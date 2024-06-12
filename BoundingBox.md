@@ -46,7 +46,7 @@ Finding an axis-aligned bounding box is very simple. First, we find the
 minimum and maximum x and y values of the point-set with respect to the
 chosen axis. Then, the axis-aligned minimum area bounding box is simply the
 box with corners
-$\{(x_{\text{min}}, y_{\text{max}}), (x_{\text{max}}, y_{\text{max}}), (x_{\text{max}}, y_{\text{max}}), (x_{\text{min}}}, y_{\text{min}})\}$.
+$$\{(x_{\text{min}}, y_{\text{max}}), (x_{\text{max}}, y_{\text{max}}), (x_{\text{max}}, y_{\text{max}}), (x_{\text{min}}, y_{\text{min}})\}$$.
 # Minimum Area Bounding Box
 Finding a minimum area bounding box is considerably trickier. The most
 efficient algorithms using the rotating calipers method to find the minimum
